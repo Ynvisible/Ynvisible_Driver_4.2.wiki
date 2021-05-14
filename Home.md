@@ -18,7 +18,7 @@ First you need to download the library and install it in the Arduino IDE. Then t
 * number_of_segments is the number of segments on the display.
 
 ## Functions
-* set(bool next_state[]);
+* [set(next_state)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.set(new_state))
 * refresh();
 * setCounterVoltage(float voltage);
 * setSwitchingTime(int time);
