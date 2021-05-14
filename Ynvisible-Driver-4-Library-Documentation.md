@@ -19,23 +19,23 @@ First you need to download the library and install it in the Arduino IDE. Then t
 
 ## Functions
 * [set(next_state)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.set(new_state))
-* refresh();
-* setCounterVoltage(float voltage);
-* setSwitchingTime(int time);
+* [refresh()](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.refresh())
+* setCounterVoltage(voltage);
+* setSwitchingTime(time);
 * reset();
-* setSeqRedVoltage(float v);
-* setSeqRedTime(int t);
-* setSeqOxiVoltage(float v);
-* setSeqOxiTime(int t);
-* setParVoltage(float v);
-* setParSwitchTime(int t);
-* setSupplyVoltage(float v);
-* setDrivingMethod(char c);
-* setRefreshTime(int t);
-* setRefreshVoltage(float v);
+* setSeqRedVoltage(voltage);
+* setSeqRedTime(time);
+* setSeqOxiVoltage(voltage);
+* setSeqOxiTime(time);
+* setParVoltage(voltage);
+* setParSwitchTime(time);
+* setSupplyVoltage(voltage);
+* setDrivingMethod(method);
+* setRefreshTime(time);
+* setRefreshVoltage(voltage);
 
 ## Custom functions for specific designs
 
-* setNumber1x7(int digit);
-* setNumber2x7(int digit);
-* setBar(int digit);
+* setNumber1x7(number);
+* setNumber2x7(number);
+* setBar(number);
