@@ -1,5 +1,5 @@
 
-# Ynvisible Driver 4 Library Documentation
+
 
 Documentation of the Ynvisible_Driver_4 library for the Ynvisible Segment Display Driver 4.x
 
