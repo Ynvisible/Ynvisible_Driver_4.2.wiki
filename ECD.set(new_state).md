@@ -1,4 +1,3 @@
-# ECD.set(new_state)
 ## Description:
 The display is updated to a new state by passing an array of ones and zeros in the set function. 
 
