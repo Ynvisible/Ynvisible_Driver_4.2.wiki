@@ -20,22 +20,22 @@ First you need to download the library and install it in the Arduino IDE. Then t
 ## Functions
 * [set(next_state)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.set(new_state))
 * [refresh()](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.refresh())
-* setCounterVoltage(voltage);
-* setSwitchingTime(time);
-* reset();
-* setSeqRedVoltage(voltage);
-* setSeqRedTime(time);
-* setSeqOxiVoltage(voltage);
-* setSeqOxiTime(time);
-* setParVoltage(voltage);
-* setParSwitchTime(time);
-* setSupplyVoltage(voltage);
-* setDrivingMethod(method);
-* setRefreshTime(time);
-* setRefreshVoltage(voltage);
+* [reset()](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.reset())
+* [setCounterVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setCounterVoltage(voltage))
+* [setSwitchingTime(time)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSwitchingTime(time))
+* [setSeqRedVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSeqRedVoltage(voltage))
+* [setSeqRedTime(time)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSeqRedTime(time))
+* [setSeqOxiVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSeqOxiVoltage(voltage))
+* [setSeqOxiTime(time)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSeqOxiTime(time))
+* [setParVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setParVoltage(voltage))
+* [setParSwitchTime(time)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setParSwitchTime(time))
+* [setSupplyVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSupplyVoltage(voltage))
+* [setDrivingMethod(method)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setDrivingMethod(method))
+* [setRefreshTime(time)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setRefreshTime(time))
+* [setRefreshVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setRefreshVoltage(voltage))
 
 ## Custom functions for specific designs
 
-* setNumber1x7(number);
-* setNumber2x7(number);
-* setBar(number);
+* [setNumber1x7(number)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setNumber1x7(number))
+* [setNumber2x7(number)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setNumber2x7(number))
+* [setBar(number)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setBar(number))
