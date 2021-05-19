@@ -21,8 +21,6 @@ First you need to download the library and install it in the Arduino IDE. Then t
 * [set(next_state)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.set(new_state))
 * [refresh()](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.refresh())
 * [reset()](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.reset())
-* [setCounterVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setCounterVoltage(voltage))
-* [setSwitchingTime(time)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSwitchingTime(time))
 * [setSeqRedVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSeqRedVoltage(voltage))
 * [setSeqRedTime(time)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSeqRedTime(time))
 * [setSeqOxiVoltage(voltage)](https://github.com/Ynvisible/Ynvisible_Driver_4.2/wiki/ECD.setSeqOxiVoltage(voltage))
