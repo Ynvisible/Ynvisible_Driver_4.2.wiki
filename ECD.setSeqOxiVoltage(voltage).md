@@ -1,7 +1,7 @@
 ## Description:
 Function that sets the variable with the oxidation voltage in sequential driving method. 
 
-Higher reduction voltage means more contrast in white state.
+Higher reduction voltage means more contrast in bright state.
 ## Parameter:
 The value should be between 0.0 and -5.0 V.
 
