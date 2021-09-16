@@ -3,8 +3,11 @@ Function that sets the variable with the oxidation voltage in sequential driving
 
 Higher reduction voltage means more contrast in bright state.
 ## Parameter:
-The value should be between 0.0 and -5.0 V.
+voltage: float.
 
 The value unit is volts and is set by default to -3.0 V.
+
+The value should be between 0.0 and -5.0 V.
+
 ## Returns:
 None
