@@ -5,6 +5,8 @@ Higher reduction voltage means more contrast in dark state and less contrast in 
 ## Parameter:
 voltage: float.
 
-The value should be between 0 and 5 V. 2,6V is set by default.
+The units are in volts and 2.6V is set by default.
+
+The value should be between 0.0 and 5.0 V. 
 ## Returns:
 None
