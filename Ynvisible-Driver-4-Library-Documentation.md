@@ -7,7 +7,7 @@ This library implements an I2C communication channel with Ynvisible Segment Disp
 
 ## Download and including the library
 
-First, you need to download the library and install it in the Arduino IDE. Then to include the library in your sketch use:
+First, you need to [download](https://github.com/Ynvisible/Ynvisible_Driver_4.2/archive/refs/tags/1.0.0.zip) the library and install it in the Arduino IDE. Then to include the library in your sketch use:
 
 `#include <Ynvisible_Driver_4.2-1.0.0.h>`
 
