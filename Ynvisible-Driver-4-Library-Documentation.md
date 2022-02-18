@@ -1,13 +1,13 @@
 
 
 
-Documentation of the Ynvisible Driver 4 library for the Ynvisible Segment Display Driver 4.x
+Documentation of the Ynvisible Driver 4 library for the Ynvisible Segment Display Driver 4.X.
 
-This library allows you to communicate with the Ynvisible Segment Display Driver using the I2C communication protocol.
+This library implements an I2C communication channel with Ynvisible Segment Display Driver.
 
 ## Download and including the library
 
-First you need to download the library and install it in the Arduino IDE. Then to include the library in your sketch use:
+First, you need to download the library and install it in the Arduino IDE. Then to include the library in your sketch use:
 
 `#include <Ynvisible_Driver_4.2-1.0.0.h>`
 
