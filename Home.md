@@ -1,4 +1,4 @@
-Documentation of the Ynvisible Driver 4 library for the Ynvisible Segment Display Driver 4.X.
+Documentation of the Ynvisible Driver 4 library for the Ynvisible Segment Display Driver 4.2.
 
 This library implements an I2C communication channel with Ynvisible Segment Display Driver.
 
